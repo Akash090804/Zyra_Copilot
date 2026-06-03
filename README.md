@@ -21,7 +21,12 @@ The system combines structured tool execution, context management, retry handlin
 * Zod-based request/response validation
 
 ---
+# Deplyment 
+Live Deployment:
+https://zyra-copilot-1.onrender.com
 
+Health Check:
+https://zyra-copilot-1.onrender.com/health
 
 # Architecture
 
